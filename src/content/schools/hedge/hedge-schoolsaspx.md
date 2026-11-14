@@ -10,7 +10,7 @@ oldPath: "/Schools/Hedge/HedgeSchoolsaspx.aspx"
     <h2>Hedge Schools</h2>
     <h3>Penal Laws</h3>
     <figure class="FigureLeft">
-        <img src="/assets/Schools/Hedge/HedgeClassroom.png" alt="ImageHedgeClass">
+        <img src="/assets/Schools/Hedge/HedgeClassRoom.png" alt="ImageHedgeClass">
     </figure>
     <p class="indentedText">
         The Penal Laws for Ireland between 1723 and 1782, were imposed in an attempt to compel 
