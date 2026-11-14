@@ -27,11 +27,28 @@ bodyClass: map-page-body
       >
       <div id="map-places-tree" class="map-places-tree" role="tree" aria-label="Places"></div>
       <div class="map-places-layers" role="group" aria-label="Map layers">
-        <button type="button" id="map-basemap-toggle" class="btn map-ctrl-btn" aria-pressed="false">Show street map</button>
+        <p class="map-layers-heading" id="map-basemap-heading">Base map</p>
+        <div class="map-basemap-list" role="radiogroup" aria-labelledby="map-basemap-heading">
+          {% for layer in mapBasemaps.layers %}
+          <button
+            type="button"
+            class="btn map-ctrl-btn map-basemap-btn{% if layer.id == mapBasemaps.defaultId %} is-active{% endif %}"
+            data-basemap="{{ layer.id }}"
+            aria-pressed="{{ 'true' if layer.id == mapBasemaps.defaultId else 'false' }}"
+          >{{ layer.label }}</button>
+          {% endfor %}
+        </div>
+        <button type="button" id="map-globe-toggle" class="btn map-ctrl-btn" aria-pressed="false">3D globe</button>
         <button type="button" id="map-townlands-toggle" class="btn map-ctrl-btn" aria-pressed="false">Show townland borders</button>
         <button type="button" id="map-townland-names-toggle" class="btn map-ctrl-btn" aria-pressed="false">Show townland names</button>
       </div>
-      <p id="map-layer-hint" class="map-layer-hint" aria-live="polite">Satellite view · click a place to fly there</p>
+      <p id="map-layer-hint" class="map-layer-hint" aria-live="polite">Aerial · click a place to fly there</p>
+      {% if mapBasemaps.osiAerial %}
+      <p class="map-licence-note">Aerial photos: Tailte Éireann (MapGenie).</p>
+      {% else %}
+      <p class="map-licence-note">Aerial photos: Esri. OSI MapGenie 25cm goes live when a licence token is set.</p>
+      {% endif %}
+      <script type="application/json" id="chs-map-basemaps">{{ mapBasemaps.json | safe }}</script>
       <p class="map-places-help">
         <a href="{{ '/about/contact-us/' | url }}">Help us enrich this map</a>
       </p>
@@ -39,6 +56,8 @@ bodyClass: map-page-body
 
     <div class="map-frame">
       <div id="chs-map" class="show-pin-labels" role="region" aria-label="Carrigtwohill historical map"></div>
+      <div id="chs-globe" class="map-globe" hidden></div>
+      <div id="chs-globe-popup" class="map-globe-popup" hidden></div>
       <div id="map-status" class="map-status">Loading map…</div>
     </div>
   </div>

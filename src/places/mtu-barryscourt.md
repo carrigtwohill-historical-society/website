@@ -2,8 +2,8 @@
 id: mtu-barryscourt
 title: Barryscourt Castle (MTU exhibit film)
 name: Barryscourt Castle (MTU exhibit film)
-lat: 51.9075
-lng: -8.2615
+lat: 51.90457678192055
+lng: -8.259136692645237
 layer: mtu
 category: exhibit
 categories:

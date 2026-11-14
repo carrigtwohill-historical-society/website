@@ -25,7 +25,17 @@ jobs:
           node-version: "22"
           cache: npm
       - run: npm ci
-      - run: npm run build
+      - name: Build site
+        env:
+          MAPGENIE_AERIAL_URL: ${{ secrets.MAPGENIE_AERIAL_URL }}
+          MAPGENIE_HIST25_URL: ${{ secrets.MAPGENIE_HIST25_URL }}
+          MAPGENIE_HIST6_URL: ${{ secrets.MAPGENIE_HIST6_URL }}
+          MAPGENIE_LICENCE: ${{ secrets.MAPGENIE_LICENCE }}
+          MAPGENIE_TILE_SIZE: ${{ secrets.MAPGENIE_TILE_SIZE }}
+          MAPGENIE_MAXZOOM: ${{ secrets.MAPGENIE_MAXZOOM }}
+          CESIUM_ION_TOKEN: ${{ secrets.CESIUM_ION_TOKEN }}
+          GOOGLE_MAPS_3D_KEY: ${{ secrets.GOOGLE_MAPS_3D_KEY }}
+        run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

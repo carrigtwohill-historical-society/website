@@ -303,8 +303,8 @@
       "id": "barryscourt-castle",
       "name": "Barryscourt Castle",
       "location": {
-        "lat": 51.9078,
-        "lng": -8.2621
+        "lat": 51.90457678192055,
+        "lng": -8.259136692645237
       },
       "category": "castles-antiquities",
       "categoryLabel": "Castle / antiquity",
@@ -326,8 +326,8 @@
       "website": "",
       "credit": null,
       "youtube": "",
-      "townland": "Carrigtwohill",
-      "townlandIrish": "Carraig Thuathail",
+      "townland": "Barryscourt",
+      "townlandIrish": "Cúirt an Bharraigh",
       "townlandSource": "computed",
       "heroImage": null,
       "heroAlt": "Barryscourt Castle",
@@ -346,8 +346,8 @@
       "id": "mtu-barryscourt",
       "name": "Barryscourt Castle (MTU exhibit film)",
       "location": {
-        "lat": 51.9075,
-        "lng": -8.2615
+        "lat": 51.90457678192055,
+        "lng": -8.259136692645237
       },
       "category": "exhibit",
       "categoryLabel": "MTU exhibit film",
@@ -365,8 +365,8 @@
       "website": "",
       "credit": "Produced by Carrigtwohill Historical Society in partnership with CIT/MTU, with support from Cork County Council and the Poor Servants of the Mother of God",
       "youtube": "",
-      "townland": "Carrigtwohill",
-      "townlandIrish": "Carraig Thuathail",
+      "townland": "Barryscourt",
+      "townlandIrish": "Cúirt an Bharraigh",
       "townlandSource": "computed",
       "heroImage": null,
       "heroAlt": "Barryscourt Castle (MTU exhibit film)",

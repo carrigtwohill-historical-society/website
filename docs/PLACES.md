@@ -49,3 +49,7 @@ npm run build-places
 npm run build
 npm start
 ```
+
+## Basemaps
+
+See [MAP.md](./MAP.md) for the engine, tile providers, Bing comparison layer, 3D globe, and MapGenie activation. Aerial defaults to Esri until licensed MapGenie URLs are set ([mapgenie-licence-request.md](./mapgenie-licence-request.md), `.env.example`).

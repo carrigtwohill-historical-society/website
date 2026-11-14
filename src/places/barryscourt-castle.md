@@ -2,8 +2,8 @@
 id: barryscourt-castle
 title: "Barryscourt Castle"
 name: "Barryscourt Castle"
-lat: 51.9078
-lng: -8.2621
+lat: 51.90457678192055
+lng: -8.259136692645237
 layer: places
 category: "castles-antiquities"
 categories:
